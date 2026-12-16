@@ -1,2 +1,1 @@
-# quantum-algorithms-notebooks
-Quantum computing experiments in Qiskit: a QRAM + Grover search subset-sum solver, and quantum subspace expansion on the [[5,1,3]] error-correcting code.
+File for all the required info you may need https://docs.google.com/document/d/1_1rvXjrdpFvMhjrrsO4fJgvwZw3rO2k-mwaaH6OgJEw/edit?tab=t.0
